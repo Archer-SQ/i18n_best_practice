@@ -1,0 +1,13 @@
+{
+  "i18n-ally.localesPaths": ["public/locales"], // 语言文件存放路径
+  "i18n-ally.sourceLanguage": "zh-CN", // 源语言
+  "i18n-ally.displayLanguage": "zh-CN", // 编辑器显示语言
+  "i18n-ally.keystyle": "nested", // Key 风格，可选 nested/flat
+  "i18n-ally.namespace": true, // 是否使用 namespace
+  "i18n-ally.sortKeys": true, // 保存时自动排序 key
+  "i18n-ally.extract.ignored": ["node_modules"], // 提取 key 时忽略的目录
+  // "i18n-ally.enabledFrameworks": ["vue"], // 插件应该识别哪种国际化框架的语法和文件格式
+  // "i18n-ally.enabledParsers": ["json"], // 插件应该识别哪种文件格式作为翻译文件
+  // "i18n-ally.enabledLanguages": ["zh-CN", "en"], // 插件应该识别哪种语言
+  "i18n-ally.extract.autoDetect": true // 自动检测未国际化的硬编码字符串
+}

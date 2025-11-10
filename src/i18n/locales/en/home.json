@@ -1,0 +1,10 @@
+{
+  "title": "This is home page",
+  "greet": "Hello, {{name}}! Today is {{date}}",
+  "messages_zero": "You have no messages",
+  "messages_one": "You have {{count}} message",
+  "messages_two": "You have {{count}} messages",
+  "messages_few": "You have {{count}} messages",
+  "messages_many": "You have {{count}} messages",
+  "messages_other": "You have {{count}} messages"
+}

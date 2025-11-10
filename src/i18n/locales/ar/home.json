@@ -1,0 +1,10 @@
+{
+  "title": "الصفحة الرئيسية",
+  "greet": "مرحبًا {{name}}! اليوم هو {{date}}",
+  "messages_zero": "ليس لديك أي رسائل",
+  "messages_one": "لديك رسالة واحدة",
+  "messages_two": "لديك رسالتان",
+  "messages_few": "لديك {{count}} رسائل",
+  "messages_many": "لديك {{count}} رسائل",
+  "messages_other": "لديك {{count}} رسالة"
+}

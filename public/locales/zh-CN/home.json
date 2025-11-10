@@ -1,0 +1,10 @@
+{
+  "title": "这是首页",
+  "greet": "你好，{{name}}！今天是 {{date}}",
+  "messages_zero": "暂无消息",
+  "messages_one": "你有 {{count}} 条消息",
+  "messages_two": "你有 {{count}} 条消息",
+  "messages_other": "你有 {{count}} 条消息",
+  "messages_few": "你有 {{count}} 条消息",
+  "messages_many": "你有 {{count}} 条消息"
+}
